@@ -1,0 +1,4 @@
+#!/bin/bash
+
+# Test runner script to run all unit and integration tests
+make -C tests/ test_all
